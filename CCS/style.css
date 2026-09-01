@@ -3,24 +3,82 @@ body {
 }
 
 h1 {
-  color: white;
-  text-align: center;
+color: white;
+text-align: center;
 }
 
 h2 {
-  color: white;
+color: white;
 }
 
 h3 {
-  color: white;
+color: white;
 }
 
 h4 {
-  color: white;
+color: white;
 }
 
 
 p {
-  font-family: comic sans-serif;
-  font-size: 20px;
+font-family: comic sans-serif;
+font-size: 20px;
+}
+
+nav {
+  background-color: #333333;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+nav li {
+  display: inline-block;
+}
+
+nav a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 15px;
+}
+
+nav a:hover {
+  background-color: #555555;
+}
+
+nav li.visible a {
+  background-color: #555555;
+}
+
+.main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+}
+
+.column {
+  flex: 1;
+  color: white;
+}
+
+img {
+  max-width: 100%;
+}
+
+footer {
+  background-color: #333333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
 }
